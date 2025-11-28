@@ -1,5 +1,3 @@
-# Final_Project_Rakamin
-Predictive Talent Intelligence : 
 # Data-Driven Strategies to Reduce Employee Turnover
 Final Project ini disusun sebagai salah satu syarat untuk menyelesaikan Data Science Career Bootcamp di <a href="https://www.rakamin.com/">Rakamin</a>.
 
